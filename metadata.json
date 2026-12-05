@@ -1,0 +1,6 @@
+{
+  "name": "摸鱼小站",
+  "description": "轻松解压的休闲摸鱼小游戏合集：池塘捞鱼、赛博木鱼、无限泡泡纸、禅意沙盘与一键老板键。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
